@@ -1,0 +1,18 @@
+#  Maven build output (rebuilt automatically)
+target/
+
+# Eclipse settings (only for my computer)
+.classpath
+.project
+.settings/
+
+# TestNG reports created when tests run
+test-output/
+
+# Complied Java files
+*.class
+
+# Windows junk files
+Thumbs.db
+Desktop.ini
+ 
